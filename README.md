@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I’m Ines 👋
 
-<!--
-**InesOkanovic/InesOkanovic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m building my way into digital income, wellness coaching, and online creativity.
 
-Here are some ideas to get you started:
+## What I’m working on:
+- Simple websites
+- Digital products
+- Wellness + coaching content
+- Learning how to earn online from my phone
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goals:
+- Build stable online income
+- Help people with real-life experience and wellness tools
+- Create simple digital systems that work
+
+## Contact:
+Open to opportunities and collaborations
